@@ -34,16 +34,16 @@
   --radio:28px;
   --sombra:0 1px 2px rgba(35,26,36,.04),0 22px 60px rgba(35,26,36,.06);
   /* Tipografía de marca: PRINCIPAL Raleway · SECUNDARIA (script) Playlist Script → Pinyon Script.
-     Raleway y Pinyon Script (licencia OFL) van incluidas en assets/fonts (sin pedir nada a servidores externos).
-     Playlist Script no se incluye: si colocas assets/fonts/PlaylistScript.otf se usa automáticamente. */
+     Raleway y Pinyon Script (licencia OFL) van incluidas en fonts (sin pedir nada a servidores externos).
+     Playlist Script no se incluye: si colocas PlaylistScript.otf se usa automáticamente. */
   --f-titulo:"Raleway",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --f-cuerpo:"Raleway",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --f-script:"Playlist Script","Pinyon Script","Snell Roundhand","Apple Chancery",cursive;
 }
-@font-face{font-family:"Raleway";font-style:normal;font-weight:500;font-display:swap;src:local("Raleway Medium"),url("assets/fonts/raleway-latin-500-normal.woff2") format("woff2")}
-@font-face{font-family:"Raleway";font-style:normal;font-weight:700;font-display:swap;src:local("Raleway Bold"),url("assets/fonts/raleway-latin-700-normal.woff2") format("woff2")}
-@font-face{font-family:"Pinyon Script";font-style:normal;font-weight:400;font-display:swap;src:local("Pinyon Script"),url("assets/fonts/pinyon-script-latin-400-normal.woff2") format("woff2")}
-/* Playlist Script: para activarla, copia PlaylistScript.otf a assets/fonts y agrega después de local(...):  ,url("assets/fonts/PlaylistScript.otf") format("opentype")  */
+@font-face{font-family:"Raleway";font-style:normal;font-weight:500;font-display:swap;src:local("Raleway Medium"),url("raleway-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:700;font-display:swap;src:local("Raleway Bold"),url("raleway-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Pinyon Script";font-style:normal;font-weight:400;font-display:swap;src:local("Pinyon Script"),url("pinyon-script-latin-400-normal.woff2") format("woff2")}
+/* Playlist Script: para activarla, copia PlaylistScript.otf a fonts y agrega después de local(...):  ,url("PlaylistScript.otf") format("opentype")  */
 @font-face{font-family:"Playlist Script";font-style:normal;font-weight:400;font-display:swap;src:local("Playlist Script")}
 
 /* 2) BASE */
@@ -541,8 +541,8 @@ const CONFIG = {
     name: 'Rincón de Jaque',
     toolName: 'El espejo emocional',
     tagline: 'Un viaje del sentir al reconocer',
-    logoSrc: 'assets/logo.png',    // Logo original (sin modificar). Si no existe, se omite y queda el nombre.
-    photoSrc: 'assets/jaque.jpg'   // Foto de la facilitadora (opcional). Si no existe, se omite.
+    logoSrc: 'logo.png',    // Logo original (sin modificar). Si no existe, se omite y queda el nombre.
+    photoSrc: 'jaque.jpg'   // Foto de la facilitadora (opcional). Si no existe, se omite.
   },
   access: {
     enabled: true,                 // false = sin filtro (usar cuando el alojamiento proteja con contraseña real)
